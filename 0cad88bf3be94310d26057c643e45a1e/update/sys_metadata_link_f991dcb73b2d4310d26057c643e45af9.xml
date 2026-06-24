@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>30ad88bf3be94310d26057c643e45a90</documentkey>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_attachment">
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/png</content_type>
+        <file_name>logo2.png</file_name>
+        <hash>e58b27f7a77dcd03be631f619d89f800027da6dd8d60dc8c3516b9635fc3f2c2</hash>
+        <image_height>388</image_height>
+        <image_width>390</image_width>
+        <size_bytes>294071</size_bytes>
+        <size_compressed>293966</size_compressed>
+        <state>available</state>
+        <sys_created_by>geny.silvestri@snc</sys_created_by>
+        <sys_created_on>2026-06-24 19:23:16</sys_created_on>
+        <sys_id>30ad88bf3be94310d26057c643e45a90</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>geny.silvestri@snc</sys_updated_by>
+        <sys_updated_on>2026-06-24 19:23:17</sys_updated_on>
+        <table_name>sys_app</table_name>
+        <table_sys_id>0cad88bf3be94310d26057c643e45a1e</table_sys_id>
+    </sys_attachment>
+</record_update>
+]]></payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>geny.silvestri@snc</sys_created_by>
+        <sys_created_on>2026-06-24 19:40:33</sys_created_on>
+        <sys_id>f991dcb73b2d4310d26057c643e45af9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>logo2.png</sys_name>
+        <sys_package display_value="TestLogo" source="x_snc_testlogo">0cad88bf3be94310d26057c643e45a1e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TestLogo">0cad88bf3be94310d26057c643e45a1e</sys_scope>
+        <sys_update_name>sys_metadata_link_f991dcb73b2d4310d26057c643e45af9</sys_update_name>
+        <sys_updated_by>geny.silvestri@snc</sys_updated_by>
+        <sys_updated_on>2026-06-24 19:40:33</sys_updated_on>
+        <tablename>sys_attachment</tablename>
+    </sys_metadata_link>
+</record_update>
