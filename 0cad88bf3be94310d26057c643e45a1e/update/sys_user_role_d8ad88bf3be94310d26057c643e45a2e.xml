@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>Default admin role</description>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>F3lqtWrJQmyHJciw+HGDDRYFHdzZJtgK5ZBN+kpihsk=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_snc_testlogo.admin</name>
